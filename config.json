@@ -1,0 +1,9 @@
+
+{
+  "ADMIN_BOT_TOKEN": "8225314395:AAG6QdqezoQDgL5YEp4gM9SChHDj9G3mZeM",
+  "SUPER_ADMIN_ID": 8136495141,
+  "DATA_FOLDER": "data",
+  "BOTS_DATA_FILE": "bots.json",
+  "ADMINS_FILE": "admins.json",
+  "MAX_LOG_LINES": 100
+}
